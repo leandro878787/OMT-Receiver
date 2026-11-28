@@ -1,28 +1,30 @@
-# OMT Receiver for Resolume Arena
+# OMT Receiver para Resolume Arena
 
-Standalone FFGL **Source** plugin for receiving video over Open Media Transport (OMT).
+**[Português (padrão)](README.md) | [English](README-EN.md)**
 
-This repository is independent from the Máscara MultiPainel project.
+Plugin **Source FFGL** independente para receber vídeo pela rede usando o Open Media Transport (OMT).
+
+Este repositório é independente do projeto Máscara MultiPainel.
 
 ## Status
 
-Initial Windows x64 build setup. The source is based on the OMTReceive implementation from [tomspace/ffgl-omt](https://github.com/tomspace/ffgl-omt), with its original copyright and license notice retained.
+Configuração inicial de compilação para Windows x64. O código-fonte é baseado na implementação OMTReceive do projeto [tomspace/ffgl-omt](https://github.com/tomspace/ffgl-omt), mantendo os avisos originais de direitos autorais e licença.
 
-The plugin has **not yet been compiled or tested in Resolume Arena 7.22**. A successful GitHub Actions build and an in-app network test are still required before treating it as ready to use.
+O plugin **ainda não foi compilado nem testado no Resolume Arena 7.22**. Antes de considerá-lo pronto para uso, ainda é necessário concluir uma compilação bem-sucedida no GitHub Actions e realizar um teste de conexão de rede dentro do Resolume.
 
-## Build
+## Compilação
 
-GitHub Actions builds the plugin on pushes to `main` and via **Actions → Build OMT Receiver → Run workflow**.
+O GitHub Actions compila o plugin quando há atualizações na branch `main`. Também é possível iniciar a compilação manualmente em **Actions → Build OMT Receiver → Run workflow**.
 
-The workflow checks out:
-- this repository;
-- the Resolume FFGL SDK;
-- the OMT dependency package from the reference project.
+O fluxo de compilação utiliza:
+- este repositório;
+- o SDK FFGL do Resolume;
+- o pacote de dependências OMT do projeto de referência.
 
-The build artifact contains `OMTReceiver.dll` and the OMT runtime DLLs. Install/test instructions will be added after the first successful build.
+O arquivo gerado contém `OMTReceiver.dll` e as DLLs de runtime do OMT. As instruções de instalação e teste serão adicionadas após a primeira compilação bem-sucedida.
 
-## Notes
+## Observações
 
-- This is a Source plugin (`FF_SOURCE`), not an effect.
-- The receiver discovers OMT sources on the network and provides a source selector.
-- Third-party SDK and runtime licenses must be preserved when redistributing dependencies.
+- Este é um plugin do tipo Source (`FF_SOURCE`), não um efeito.
+- O receiver procura fontes OMT disponíveis na rede e oferece um seletor de fontes.
+- As licenças de SDKs e runtimes de terceiros devem ser preservadas ao redistribuir essas dependências.
